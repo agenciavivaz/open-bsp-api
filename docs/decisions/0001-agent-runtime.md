@@ -1,7 +1,7 @@
 # 0001: Como o Claude roda o agente
 
 - Data: 17/12/2026
-- Status: proposta, aguardando decisão do Diego
+- Status: aceita em 17/12/2026: A+ (agente nativo com proxy `vivaz-agent`)
 
 ## Contexto
 
