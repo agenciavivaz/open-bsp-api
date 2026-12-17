@@ -5,6 +5,9 @@
 Open BSP API — a multi-tenant WhatsApp Business Platform integration built with
 Deno, Postgres, and Supabase Edge Functions. See README.md for full details.
 
+Camada Vivaz (agentes de IA no WhatsApp sobre este fork): siga também
+`docs/CLAUDE-vivaz.md`.
+
 ## Local checks must match CI (deno)
 
 CI (`.github/workflows/check.yml`) runs:
